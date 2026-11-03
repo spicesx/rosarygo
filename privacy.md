@@ -200,6 +200,8 @@ RosaryGo does not maintain user accounts. Private CloudKit content is associated
 
 The most direct way to delete synchronized RosaryGo content is to use **Settings → Delete Data from iCloud** in the App.
 
+To ask us to delete the purchase record that RevenueCat keeps for RosaryGo, follow the steps on [Delete Your RosaryGo Data](delete-data.html).
+
 To make another privacy request, contact us using the email address below.
 
 ## Children’s Privacy
